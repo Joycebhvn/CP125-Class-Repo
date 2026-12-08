@@ -1,6 +1,9 @@
 # Lab 02 Exercise 1: Mall Parking
 
 import math
+def time_to_minutes(hour, minute):
+    minutes = hour * 60 + minute
+    return minutes
 
 # Car 1
 plate1 = "WXY 1234"
