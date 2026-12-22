@@ -1,11 +1,15 @@
-def count_above_average (marks):
-    if len(marks) == 0:
-        return 0
-    average = sum(marks) / len(marks)
-    above_average = []
+def find_personal_bests(time):
+    personal_best = []
+    if len(time) == 0:
+        return personal_best
 
-    for mark in marks:
-        if mark > average:
-            above_average.append(mark)
+    best_time = time[0]
+    personal_best.append(0)
 
-    print(len(above_average)) 
+    for i in range(1, len(time)):
+        if time[i] < best_time:
+            personal_best.append(i)
+            best_time = time[i]
+    return personal_best
+
+print(find_personal_bests([60, 50, 55, 52]))
