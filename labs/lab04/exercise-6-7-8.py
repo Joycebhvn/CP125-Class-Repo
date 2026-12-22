@@ -45,5 +45,3 @@ def find_personal_bests(time):
             personal_best.append(i)
             best_time = time[i]
     return personal_best
-
-print(find_personal_bests([60, 50, 55, 52]))
