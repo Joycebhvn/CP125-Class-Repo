@@ -7,6 +7,7 @@ def find_overdraft_days(balance, transactions):
             days.append(i)
     return days
 
+
 #Exercise 7
 def get_dry_spells(rainfall):
     dry_spells = []
@@ -22,14 +23,12 @@ def get_dry_spells(rainfall):
         dry_spells.append(count)
     return dry_spells
 
-def fing_longest_dry_spell(rainfall):
+def find_longest_dry_spell(rainfall):
     dry_spells = get_dry_spells(rainfall)
     if len(dry_spells) == 0:
         return 0
     return max(dry_spells)
 
-print(get_dry_spells([0,0,5,0,0,0,2,0]))
-print(fing_longest_dry_spell([0,0,5,0,0,0,2,0]))
 
 #Exercise 8
 def find_personal_bests(time):
